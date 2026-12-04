@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ja" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>使い方 | 多機能タイマー</title>
+    <meta name="description" content="多機能タイマーの使い方。シングルタイマー、シーケンスタイマー、プリセットルーチン（ポモドーロ・HIIT・学習＆休憩）の設定方法を説明します。">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300">
+
+    <header class="w-full border-b border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold bg-gradient-to-r from-cyan-500 to-blue-600 bg-clip-text text-transparent">多機能タイマー</a>
+            <a href="index.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-cyan-500 transition">← トップに戻る</a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 w-full flex-1">
+        <div class="bg-white dark:bg-slate-800/80 rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-100 dark:border-slate-700/50">
+            <h1 class="text-2xl font-bold mb-6">使い方</h1>
+            <p class="text-sm leading-relaxed mb-6">多機能タイマーには「シングルタイマー」と「シーケンスタイマー」の2つのモードがあります。用途に合わせて使い分けてください。</p>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">シングルタイマーの使い方</h2>
+            <ol class="text-sm leading-relaxed list-decimal list-inside space-y-1">
+                <li>画面上部の「シングルタイマー」を選ぶ</li>
+                <li>「時・分・秒」の欄に計りたい時間を入力する（「+1分」「+5分」「+10分」「+25分」のボタンでも追加できます）</li>
+                <li>スタートボタンを押すとカウントダウンが始まります。一時停止・リセットもボタンで操作できます</li>
+                <li>時間が来ると音でお知らせします</li>
+            </ol>
+            <p class="text-sm leading-relaxed mt-3">カップ麺の待ち時間や、短い休憩、テスト形式の演習など、1回だけ時間を計りたい場面に向いています。</p>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">プリセットルーチンの使い方</h2>
+            <p class="text-sm leading-relaxed">画面の「プリセットルーチン」から選ぶだけで、よく使う時間の組み合わせをそのまま始められます。</p>
+            <ul class="text-sm leading-relaxed list-disc list-inside space-y-1 mt-2">
+                <li><strong>ポモドーロ</strong>：25分作業＋5分休憩を繰り返し、4回目に長休憩。集中して勉強・仕事をしたいときに</li>
+                <li><strong>HIIT 運動</strong>：20秒の高負荷運動＋10秒休憩を8周。短時間のトレーニングに</li>
+                <li><strong>学習＆休憩</strong>：45分勉強＋15分休憩。学校の授業と同じリズムで勉強したいときに</li>
+            </ul>
+            <p class="text-sm leading-relaxed mt-3">ポモドーロの考え方については <a href="pomodoro.html" class="text-cyan-500 hover:text-cyan-600 underline">ポモドーロテクニックとは</a> のページで解説しています。</p>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">シーケンスタイマーの使い方（自分だけの組み合わせ）</h2>
+            <ol class="text-sm leading-relaxed list-decimal list-inside space-y-1">
+                <li>画面上部の「シーケンスタイマー」を選ぶ</li>
+                <li>ステップ名（例：作業）、分・秒、カテゴリを入力して「追加」ボタンを押す</li>
+                <li>必要な分だけステップを追加すると「シーケンスステップ一覧」に並びます。不要なステップは削除できます</li>
+                <li>スタートを押すと、ステップが上から順番に自動で進みます。途中で次のステップに進みたいときはスキップボタンが使えます</li>
+            </ol>
+            <p class="text-sm leading-relaxed mt-3">「単語20分→休憩5分→問題演習30分」のような自分専用のルーチンを作りたいときにおすすめです。</p>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">表示の切り替え</h2>
+            <p class="text-sm leading-relaxed">画面右上のボタンで、ダークモードとライトモードを切り替えられます。夜の勉強にはダークモードが見やすいです。</p>
+        </div>
+    </main>
+
+    <footer class="w-full border-t border-slate-200 dark:border-slate-800 py-6 mt-8">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500 dark:text-slate-400">
+            <p>© 2026 多機能タイマー</p>
+            <nav class="flex flex-wrap justify-center gap-4">
+                <a href="guide.html" class="hover:text-cyan-500 transition">使い方</a>
+                <a href="pomodoro.html" class="hover:text-cyan-500 transition">ポモドーロ解説</a>
+                <a href="about.html" class="hover:text-cyan-500 transition">このサイトについて</a>
+                <a href="privacy.html" class="hover:text-cyan-500 transition">プライバシーポリシー</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
