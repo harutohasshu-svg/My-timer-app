@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>このサイトについて・お問い合わせ | 多機能タイマー</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { darkMode: 'class' }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300">
+
+    <header class="w-full border-b border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/50 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="text-xl font-bold bg-gradient-to-r from-cyan-500 to-blue-600 bg-clip-text text-transparent">多機能タイマー</a>
+            <a href="index.html" class="text-sm text-slate-500 dark:text-slate-400 hover:text-cyan-500 transition">← トップに戻る</a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 py-8 w-full flex-1">
+        <div class="bg-white dark:bg-slate-800/80 rounded-3xl p-6 sm:p-8 shadow-xl border border-slate-100 dark:border-slate-700/50">
+            <h1 class="text-2xl font-bold mb-6">このサイトについて</h1>
+            <p class="text-sm leading-relaxed mb-6">「多機能タイマー」は、勉強・仕事・運動・日常生活の時間管理に使える、無料のWebタイマーです。インストール不要で、ブラウザを開くだけで使えます。</p>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">主な機能</h2>
+            <ul class="text-sm leading-relaxed list-disc list-inside space-y-1">
+                <li>シングルタイマー：時・分・秒を自由に設定</li>
+                <li>シーケンスタイマー：複数のステップを順番に自動で進める</li>
+                <li>プリセットルーチン：ポモドーロ（25分作業＋5分休憩）、HIIT（20秒＋10秒）、学習＆休憩（45分勉強＋15分休憩）</li>
+                <li>ダークモード／ライトモード切り替え</li>
+            </ul>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">運営者情報</h2>
+            <ul class="text-sm leading-relaxed space-y-1">
+                <li>サイト名：多機能タイマー</li>
+                <li>運営者：多機能タイマー運営者</li>
+                <li>開設：2026年</li>
+            </ul>
+
+            <h2 class="text-lg font-semibold mt-6 mb-2">お問い合わせ</h2>
+            <p class="text-sm leading-relaxed">不具合の報告やご意見は、GitHubのIssueからお願いします。<br>
+            <a href="https://github.com/harutohasshu-svg/My-timer-app/issues" class="text-cyan-500 hover:text-cyan-600 underline" target="_blank" rel="noopener">お問い合わせはこちら（GitHub Issues）</a><br>
+            <span class="text-slate-500 dark:text-slate-400">※ 内容によっては返信できない場合があります。あらかじめご了承ください。</span></p>
+        </div>
+    </main>
+
+    <footer class="w-full border-t border-slate-200 dark:border-slate-800 py-6 mt-8">
+        <div class="max-w-4xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-500 dark:text-slate-400">
+            <p>© 2026 多機能タイマー</p>
+            <nav class="flex gap-4">
+                <a href="about.html" class="hover:text-cyan-500 transition">このサイトについて</a>
+                <a href="privacy.html" class="hover:text-cyan-500 transition">プライバシーポリシー</a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+</html>
