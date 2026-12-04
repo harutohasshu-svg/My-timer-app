@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harutohasshu-svg.github.io/My-timer-app/sitemap.xml
